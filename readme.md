@@ -287,6 +287,7 @@
 
 - [GPTCache](https://github.com/zilliztech/GPTCache) - Semantic cache to store responses from LLM queries.
 - [knowledge-gpt](https://github.com/geeks-of-data/knowledge-gpt) - Extract knowledge from information sources.
+- [VeroQ Shield](https://github.com/veroq-ai/shield) - Verify any ChatGPT/LLM output in one function call with trust scores and corrections.
 
 ### Go
 
